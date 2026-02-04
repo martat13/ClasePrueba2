@@ -1,0 +1,310 @@
+public class Genero {
+    private int id;
+    private String nombre;
+
+    public Genero() {}
+
+    public Genero(int id, String nombre) {
+        this.id = id;
+        this.nombre = nombre;
+    }
+
+    // Getters y Setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    @Override
+    public String toString() {
+        return "Genero: " + nombre;
+    }
+}
+
+
+
+ public class Clasificacion {
+    private int id;
+    private String nombre;
+
+    public Clasificacion() {}
+
+    public Clasificacion(int id, String nombre) {
+        this.id = id;
+        this.nombre = nombre;
+    }
+
+    // Getters y Setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    @Override
+    public String toString() {
+        return "Clasificación: " + nombre;
+    }
+}
+
+
+
+
+
+
+public class Reparto {
+    private int idReparto;
+    private int idFilmografia;
+    private String nombreActor;
+    private String papel;
+
+    public Reparto() {}
+
+    public Reparto(int idReparto, int idFilmografia, String nombreActor, String papel) {
+        this.idReparto = idReparto;
+        this.idFilmografia = idFilmografia;
+        this.nombreActor = nombreActor;
+        this.papel = papel;
+    }
+
+    // Getters y Setters
+    public int getIdReparto() { return idReparto; }
+    public void setIdReparto(int idReparto) { this.idReparto = idReparto; }
+    public int getIdFilmografia() { return idFilmografia; }
+    public void setIdFilmografia(int idFilmografia) { this.idFilmografia = idFilmografia; }
+    public String getNombreActor() { return nombreActor; }
+    public void setNombreActor(String nombreActor) { this.nombreActor = nombreActor; }
+    public String getPapel() { return papel; }
+    public void setPapel(String papel) { this.papel = papel; }
+
+    @Override
+    public String toString() {
+        return nombreActor + " como " + papel;
+    }
+}
+
+
+
+
+
+
+
+
+import java.time.LocalDate;
+
+public class Factura {
+    private int numFactura;
+    private int suscripcionId;
+    private int cuentaId;
+    private double importePvp;
+    private String metodoPago;
+    private LocalDate fechaFactura;
+
+    public Factura() {
+
+    public Factura(int numFactura, int suscripcionId, int cuentaId, double importePvp, String metodoPago, LocalDate fechaFactura) {
+
+        this.numFactura = numFactura;
+        this.suscripcionId = suscripcionId;
+        this.cuentaId = cuentaId;
+        this.importePvp = importePvp;
+        this.metodoPago = metodoPago;
+        this.fechaFactura = fechaFactura;
+    }
+
+    // Getters y Setters
+    public int getNumFactura() { return numFactura; 
+}
+    public void setNumFactura(int numFactura) { this.numFactura = numFactura; 
+}
+    public int getSuscripcionId() { return suscripcionId; 
+}
+    public void setSuscripcionId(int suscripcionId) { this.suscripcionId = suscripcionId; 
+}
+    public int getCuentaId() { return cuentaId; 
+}
+    public void setCuentaId(int cuentaId) { this.cuentaId = cuentaId;
+ }
+    public double getImportePvp() { return importePvp;
+ }
+    public void setImportePvp(double importePvp) { this.importePvp = importePvp; 
+}
+    public String getMetodoPago() { return metodoPago; 
+}
+    public void setMetodoPago(String metodoPago)
+ {
+ this.metodoPago = metodoPago;
+ }
+    public LocalDate getFechaFactura() { return fechaFactura; 
+}
+    public void setFechaFactura(LocalDate fechaFactura) { 
+this.fechaFactura = fechaFactura; 
+}
+
+    @Override
+    public String toString() {
+        return "Factura #" + numFactura + " - Importe: " + importePvp + "€";
+    }
+}
+
+
+
+
+
+
+
+public class Cuenta {
+    private int idCuenta;
+    private String tipoCuenta;
+    private String nombre;
+    private String passwordHash;
+
+    // Constructores
+    public Cuenta() {}
+
+    public Cuenta(int idCuenta, String tipoCuenta, String nombre, String passwordHash) {
+        this.idCuenta = idCuenta;
+        this.tipoCuenta = tipoCuenta;
+        this.nombre = nombre;
+        this.passwordHash = passwordHash;
+    }
+
+    // Getters y Setters
+    public int getIdCuenta() { return idCuenta; }
+    public void setIdCuenta(int idCuenta) { this.idCuenta = idCuenta; }
+
+    public String getTipoCuenta() { return tipoCuenta; }
+    public void setTipoCuenta(String tipoCuenta) { this.tipoCuenta = tipoCuenta; }
+
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    public String getPasswordHash() { return passwordHash; }
+    public void setPasswordHash(String passwordHash) { this.passwordHash = passwordHash; }
+
+    @Override
+    public String toString() {
+        return "Cuenta{" + "id=" + idCuenta + ", nombre='" + nombre + "', tipo='" + tipoCuenta + "'}";
+    }
+}
+
+
+
+
+
+
+
+
+public class Pais {
+    private int id;
+    private String nombre;
+
+    // Constructores
+    public Pais() {}
+
+    public Pais(int id, String nombre) {
+        this.id = id;
+        this.nombre = nombre;
+    }
+
+    // Getters y Setters
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
+
+    public String getNombre() { return nombre; }
+    public void setNombre(String nombre) { this.nombre = nombre; }
+
+    @Override
+    public String toString() {
+        return "Pais{" + "id=" + id + ", nombre='" + nombre + "'}";
+    }
+}
+
+
+
+
+
+
+
+import java.time.LocalDate;
+
+public class Filmografia {
+    // Atributos (basados en las columnas de tu tabla SQL)
+    private int id;
+    private String titulo;
+    private LocalDate fechaEstreno; // Corresponde al tipo DATE en SQL
+    private String sinopsis;
+    private Pais pais; // Relación con la tabla Pais (FK)
+    private Clasificacion clasificacion; // Relación con la tabla Clasificacion (FK)
+
+    // 1. Constructor vacío (necesario para muchos frameworks)
+    public Filmografia() {
+    }
+
+    // 2. Constructor con todos los parámetros
+    public Filmografia(int id, String titulo, LocalDate fechaEstreno, String sinopsis, Pais pais, Clasificacion clasificacion) {
+        this.id = id;
+        this.titulo = titulo;
+        this.fechaEstreno = fechaEstreno;
+        this.sinopsis = sinopsis;
+        this.pais = pais;
+        this.clasificacion = clasificacion;
+    }
+
+    // 3. Getters y Setters
+    public int getId() {
+        return id;
+    }
+
+    public void setId(int id) {
+        this.id = id;
+    }
+
+    public String getTitulo() {
+        return titulo;
+    }
+
+    public void setTitulo(String titulo) {
+        this.titulo = titulo;
+    }
+
+    public LocalDate getFechaEstreno() {
+        return fechaEstreno;
+    }
+
+    public void setFechaEstreno(LocalDate fechaEstreno) {
+        this.fechaEstreno = fechaEstreno;
+    }
+
+    public String getSinopsis() {
+        return sinopsis;
+    }
+
+    public void setSinopsis(String sinopsis) {
+        this.sinopsis = sinopsis;
+    }
+
+    public Pais getPais() {
+        return pais;
+    }
+
+    public void setPais(Pais pais) {
+        this.pais = pais;
+    }
+
+    public Clasificacion getClasificacion() {
+        return clasificacion;
+    }
+
+    public void setClasificacion(Clasificacion clasificacion) {
+        this.clasificacion = clasificacion;
+    }
+
+ 
+    @Override
+    public String toString() {
+        return "Filmografia{" +
+                "id=" + id +
+                ", titulo='" + titulo + '\'' +
+                ", fechaEstreno=" + fechaEstreno +
+                ", pais=" + (pais != null ? pais.getNombre() : "N/A") +
+                ", clasificacion=" + (clasificacion != null ? clasificacion.
